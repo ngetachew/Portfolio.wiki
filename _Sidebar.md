@@ -1,1 +1,1 @@
-![Perpetual Motion Machine](https://github.com/ngetachew/Portfolio/blob/master/images/20180918_075855.jpg)
+ 
