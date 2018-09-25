@@ -3,3 +3,5 @@
 [Week 2](https://github.com/ngetachew/Portfolio/wiki/Week-2:-September-4---September-10)
 
 [Week 3](https://github.com/ngetachew/Portfolio/wiki/Week-3:-September-11---17)
+
+[Week 4](https://github.com/ngetachew/Portfolio/wiki/Week-4:-September-19-25)
