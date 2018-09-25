@@ -1,1 +1,1 @@
-Welcome to the Portfolio wiki!
+[Week 1](https://github.com/ngetachew/Portfolio/wiki/Week-1:-August-28---September-3)
