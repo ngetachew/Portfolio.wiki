@@ -1,0 +1,1 @@
+The focus of this week was getting the Robotic Arm that we inherited to work.
