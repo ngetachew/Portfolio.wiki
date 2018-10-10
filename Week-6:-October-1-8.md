@@ -1,1 +1,5 @@
-l
+My theory from the previous entry was correct; after we replaced all of the hardware, the Robotic Arm was working perfectly. This allowed us to begin to optimize the `auto()` function. No matter how much we tweaked the speeds, the arm fail to drop the ball at exactly the right position. We fixed this by calling the `sendPWM()` function twice in the code, and making it so that the arm would not raise itself unless the corresponding sensor detected that the ball was there. We also made it so that if the sensor doesn't detect the ball, the arm will try to drop it in again.
+
+After the Robotic Arm was done, we began setting up the Surface Pro's. The goal was to make it so that each person had their own to use. The setup process was initially really easy, all it took was renaming a few things in the settings. After this, however, we had to set up a vnc server to communicate with the Raspberry Pi using Pycharm.
+
+Pycharm is an extremely useful IDE that makes it really easy to debug code. We were able to get a special licences.     
