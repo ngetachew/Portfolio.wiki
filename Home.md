@@ -12,3 +12,5 @@
 
 [Week 6](https://github.com/ngetachew/Portfolio/wiki/Week-6:-October-1-8)
 
+[Week 7](https://github.com/ngetachew/Portfolio/wiki/Week-7:-October-10-15)
+
