@@ -1,1 +1,1 @@
-e
+The focus of this past week was getting the DeltaArm to work.
