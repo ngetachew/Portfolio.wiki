@@ -26,4 +26,6 @@
 
 [Week 16](https://github.com/ngetachew/Portfolio/wiki/Week-16)
 
-[
+[Week 17](https://github.com/ngetachew/Portfolio/wiki/Week-17)
+
+[Week 18](https://github.com/ngetachew/Portfolio/wiki/Week-18)
