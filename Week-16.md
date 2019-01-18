@@ -2,7 +2,7 @@ On Monday, I wasn't able to do much with the Pi because one of my partners was w
 
 On Tuesday, me and one of my partners made a little bit of progress on the touchscreen, but I was more focused on the Bear's path finding algorithm. At this point, Shaeer came and told our group that our number one priority should be getting the Delta Arm to be fully functional. This lead me to stop working on the Bear and start working on getting the individual functions to work. For the next three days, all I did was debug and troubleshoot the `move_to_point()` and 'move_to_point_in_straight_line()` function. The `move_to_point()` function was intended to move the Delta Arm using a Cartesian coordinate plane. Of course, it wasn't working initially, the arm had variables that were reliant on measurements that needed to be remeasured. We were able to use inclinometers and the CAD file:
 
-![CADFILE](2)
+![CADFILE](https://github.com/ngetachew/Portfolio/blob/master/images/20181204_085027.jpg)
 
  After this I began to work on 'move_to_point_in_straight_line()`. This proved to be an enormous task. Interestingly, the function that we were provided with actually moved the arm in an arc rather than a straight line. This function uses various other Delta Arm functions, and I found that these were the source of the error. Specifically, the `forward_kinematics()_` functions, which is supposed to take three Cartesian coordinates and turn them into angles for the motor to adjust itself to. To fix this, I found an alternative function online that accomplishes the same thing. The function was in C, but I converted it to python. Here's the original:
 `int delta_calcForward(float theta1, float theta2, float theta3, float &x0, float &y0, float &z0) {
