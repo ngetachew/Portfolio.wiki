@@ -1,5 +1,7 @@
 On Monday, the `forward_kinematics` function stopped working. I found that if you plug in 0 for any of the coordinates, it returned the correct angle,, but otherwise, it didn't work. I resorted to going back on the internet to find another alternative. Thankfully, a grad student from Ohio State did a research paper on Delta Arms and published it on the internet. However, his work was not well commented, so I found it difficult to implement it in my code. Here is a screenshot of it:
 
+![ohio](https://github.com/ngetachew/Portfolio/blob/master/images/Ohio.PNG)
+
 He also didn't bother to discuss the required measurements for his variables outside of a few diagrams, which left me and a mentor guessing what he meant.
 
 The solution I found left me banging my head against the desk. I found another repository on GitHub that had a slightly different version of `DeltaArm.py`, so I copied in its `forward_kinematics` function, and it worked. Here is the final code:
